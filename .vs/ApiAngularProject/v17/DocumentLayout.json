@@ -1,0 +1,579 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\ApiAngularProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\services\\purchaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\services\\purchaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\repositories\\purchaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\repositories\\purchaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\models\\purchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\models\\purchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\dto\\purchasedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\dto\\purchasedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\controllers\\purchasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\controllers\\purchasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\dto\\giftdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\dto\\giftdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\controllers\\giftcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\controllers\\giftcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\interfaces\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\interfaces\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\repositories\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\repositories\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\controllers\\rafflecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\controllers\\rafflecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\dto\\cartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\dto\\cartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\dto\\raffledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\dto\\raffledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\interfaces\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\interfaces\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\migrations\\20260205153452_initialcreate1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\migrations\\20260205153452_initialcreate1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\dto\\authdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\dto\\authdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\models\\gift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\models\\gift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\dto\\donordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\dto\\donordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\models\\donor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\models\\donor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\dto\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\dto\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|e:\\apiangularproject\\apiangularproject\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B0AD387-0866-493C-AA4B-C2348B51B502}|ApiAngularProject\\ApiAngularProject.csproj|solutionrelative:apiangularproject\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PurchaseController.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\Controllers\\PurchaseController.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\Controllers\\PurchaseController.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\Controllers\\PurchaseController.cs",
+              "RelativeToolTip": "ApiAngularProject\\Controllers\\PurchaseController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAswC4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T12:52:17.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\Controllers\\CartController.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\Controllers\\CartController.cs",
+              "RelativeToolTip": "ApiAngularProject\\Controllers\\CartController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAADwvz8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T10:46:46.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Purchase.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\Models\\Purchase.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\Models\\Purchase.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\Models\\Purchase.cs",
+              "RelativeToolTip": "ApiAngularProject\\Models\\Purchase.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA3wBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T23:37:38.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PurchaseService.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\Services\\PurchaseService.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\Services\\PurchaseService.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\Services\\PurchaseService.cs",
+              "RelativeToolTip": "ApiAngularProject\\Services\\PurchaseService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T23:38:06.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CartRepository.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\Repositories\\CartRepository.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\Repositories\\CartRepository.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\Repositories\\CartRepository.cs",
+              "RelativeToolTip": "ApiAngularProject\\Repositories\\CartRepository.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAowGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T20:19:34.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GiftController.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\Controllers\\GiftController.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\Controllers\\GiftController.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\Controllers\\GiftController.cs",
+              "RelativeToolTip": "ApiAngularProject\\Controllers\\GiftController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAswFEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T18:56:34.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PurchaseDto.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\DTO\\PurchaseDto.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\DTO\\PurchaseDto.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\DTO\\PurchaseDto.cs",
+              "RelativeToolTip": "ApiAngularProject\\DTO\\PurchaseDto.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAzwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T23:38:17.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PurchaseRepository.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\Repositories\\PurchaseRepository.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\Repositories\\PurchaseRepository.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\Repositories\\PurchaseRepository.cs",
+              "RelativeToolTip": "ApiAngularProject\\Repositories\\PurchaseRepository.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAA/wEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T23:37:55.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CartService.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\Services\\CartService.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\Services\\CartService.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\Services\\CartService.cs",
+              "RelativeToolTip": "ApiAngularProject\\Services\\CartService.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAwwFoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T01:25:34.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GiftDto.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\DTO\\GiftDto.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\DTO\\GiftDto.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\DTO\\GiftDto.cs",
+              "RelativeToolTip": "ApiAngularProject\\DTO\\GiftDto.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T17:14:18.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\Controllers\\CategoryController.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "ApiAngularProject\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAswEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T12:15:43.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\Services\\CategoryService.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\Services\\CategoryService.cs",
+              "RelativeToolTip": "ApiAngularProject\\Services\\CategoryService.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAwwEsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T12:16:11.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ICartService.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\Interfaces\\ICartService.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\Interfaces\\ICartService.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\Interfaces\\ICartService.cs",
+              "RelativeToolTip": "ApiAngularProject\\Interfaces\\ICartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T20:18:35.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\Controllers\\UserController.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\Controllers\\UserController.cs",
+              "RelativeToolTip": "ApiAngularProject\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAqwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T16:45:07.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\Models\\Cart.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\Models\\Cart.cs",
+              "RelativeToolTip": "ApiAngularProject\\Models\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T00:34:23.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RaffleController.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\Controllers\\RaffleController.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\Controllers\\RaffleController.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\Controllers\\RaffleController.cs",
+              "RelativeToolTip": "ApiAngularProject\\Controllers\\RaffleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-08T00:11:08.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RaffleDto.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\DTO\\RaffleDto.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\DTO\\RaffleDto.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\DTO\\RaffleDto.cs",
+              "RelativeToolTip": "ApiAngularProject\\DTO\\RaffleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T23:38:16.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CartDto.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\DTO\\CartDto.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\DTO\\CartDto.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\DTO\\CartDto.cs",
+              "RelativeToolTip": "ApiAngularProject\\DTO\\CartDto.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T19:15:06.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\Services\\TokenService.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\Services\\TokenService.cs",
+              "RelativeToolTip": "ApiAngularProject\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T19:01:43.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ICartRepository.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\Interfaces\\ICartRepository.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\Interfaces\\ICartRepository.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\Interfaces\\ICartRepository.cs",
+              "RelativeToolTip": "ApiAngularProject\\Interfaces\\ICartRepository.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwAkAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T20:22:42.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\Program.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\Program.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\Program.cs",
+              "RelativeToolTip": "ApiAngularProject\\Program.cs",
+              "ViewState": "AgIAAF8BAAAAAAAAAADgv2sBAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T15:31:08.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\Models\\CartItem.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\Models\\CartItem.cs",
+              "RelativeToolTip": "ApiAngularProject\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAADwvxcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T00:34:32.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\WeatherForecast.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\WeatherForecast.cs",
+              "RelativeToolTip": "ApiAngularProject\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T10:59:07.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiAngularProject\\appsettings.json",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\appsettings.json",
+              "RelativeToolTip": "ApiAngularProject\\appsettings.json",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-06T10:59:08.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20260205153452_InitialCreate1.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\Migrations\\20260205153452_InitialCreate1.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\Migrations\\20260205153452_InitialCreate1.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\Migrations\\20260205153452_InitialCreate1.cs",
+              "RelativeToolTip": "ApiAngularProject\\Migrations\\20260205153452_InitialCreate1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T15:34:52.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AuthDto.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\DTO\\AuthDto.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\DTO\\AuthDto.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\DTO\\AuthDto.cs",
+              "RelativeToolTip": "ApiAngularProject\\DTO\\AuthDto.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAADwv0EAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T15:09:06.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\Services\\UserService.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\Services\\UserService.cs",
+              "RelativeToolTip": "ApiAngularProject\\Services\\UserService.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAuwEYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T15:29:17.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Gift.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\Models\\Gift.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\Models\\Gift.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\Models\\Gift.cs",
+              "RelativeToolTip": "ApiAngularProject\\Models\\Gift.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAADwvyMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T17:14:30.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\Models\\User.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\Models\\User.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\Models\\User.cs",
+              "RelativeToolTip": "ApiAngularProject\\Models\\User.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAIwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T15:08:19.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DonorDto.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\DTO\\DonorDto.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\DTO\\DonorDto.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\DTO\\DonorDto.cs",
+              "RelativeToolTip": "ApiAngularProject\\DTO\\DonorDto.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAmwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T17:56:52.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Donor.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\Models\\Donor.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\Models\\Donor.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\Models\\Donor.cs",
+              "RelativeToolTip": "ApiAngularProject\\Models\\Donor.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA2wCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T17:57:10.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CategoryDto.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\DTO\\CategoryDto.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\DTO\\CategoryDto.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\DTO\\CategoryDto.cs",
+              "RelativeToolTip": "ApiAngularProject\\DTO\\CategoryDto.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAIwA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T17:59:34.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Category.cs",
+              "DocumentMoniker": "E:\\ApiAngularProject\\ApiAngularProject\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "ApiAngularProject\\Models\\Category.cs",
+              "ToolTip": "E:\\ApiAngularProject\\ApiAngularProject\\Models\\Category.cs",
+              "RelativeToolTip": "ApiAngularProject\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T17:58:45.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Microsoft.PackageDependencyResolution.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ViewState": "AgIAAPwAAAAAAAAAAAAcwAkBAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-02-04T15:40:26.734Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
